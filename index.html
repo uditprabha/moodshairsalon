@@ -1,0 +1,1657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moods Hair Salon | Premium Hair Salon in Vancouver</title>
+<meta name="description" content="Moods Hair Salon is a premium salon in Vancouver, BC — senior stylists, professional colour, balayage and styling. Book your appointment online.">
+<meta name="theme-color" content="#F6F2EB">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Moods Hair Salon | Premium Hair Salon in Vancouver">
+<meta property="og:description" content="A premium Vancouver salon — senior stylists, exceptional colour and considered transformations. Book your appointment online.">
+<meta property="og:url" content="https://www.moodshairsalon.com/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:locale" content="en_CA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Moods Hair Salon | Premium Hair Salon in Vancouver">
+<meta name="twitter:description" content="A premium Vancouver salon — senior stylists, exceptional colour and considered transformations.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=1200&q=80">
+<link rel="canonical" href="https://www.moodshairsalon.com/">
+
+<!-- Structured data — BeautySalon (LocalBusiness). Only factual, publicly available information. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "Moods Hair Salon",
+  "url": "https://www.moodshairsalon.com/",
+  "description": "Premium hair salon in Vancouver, British Columbia — senior stylists, colour, balayage and styling.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Vancouver",
+    "addressRegion": "British Columbia",
+    "addressCountry": "CA"
+  }
+}
+</script>
+
+<!-- Fonts: loaded with preconnect + display=swap so they never block rendering -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap">
+
+<style>
+/* ============================================================
+   MOODS HAIR SALON — PREMIUM REDESIGN DEMO
+   Single-file build · HTML5 + CSS3 + Vanilla JS · Hostinger-ready
+   ------------------------------------------------------------
+   IMAGE REPLACEMENT GUIDE (swap demo photography for real work):
+     HERO            : images.unsplash.com/photo-1516975080664-ed2fc6a32937
+     STORY (salon)   : images.unsplash.com/photo-1523263685509-57c1d050d19b
+     SERVICES        : 1562322140 (cuts) · 1605497788044 (colour)
+                       1618886614638 (balayage) · 1616394584738 (blonde)
+                       1503951914875 (men) · 1522337660859 (occasion)
+     PORTFOLIO       : 1559599101 · 1633681926022 · 1600948836101
+                       1599351431202 · 1616683693504 · 1620331311520
+                       1595476108010 · 1521146764736 · 1580618672591
+     BEFORE / AFTER  : 1580618672591 (before) · 1560066984 (after)
+     STYLISTS        : 1534528741775 · 1544005313 · 1507003211169
+   ============================================================ */
+
+/* ---------- Tokens ---------- */
+:root{
+  --bg: #F6F2EB;            /* warm ivory            */
+  --bg-soft: #EFE9DF;       /* deeper ivory          */
+  --paper: #FBF8F3;         /* off-white cards       */
+  --ink: #211D18;           /* warm charcoal         */
+  --ink-2: #4A4238;         /* soft charcoal (body)  */
+  --taupe: #7D7366;         /* muted taupe (meta)    */
+  --line: #E1DACC;          /* hairline border       */
+  --gold: #A8864F;          /* muted metallic gold   */
+  --gold-deep: #8A6A3B;     /* gold, readable on light bg */
+  --gold-soft: #C9B48C;     /* gold on dark bg       */
+  --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --header-h: 86px;
+  --header-h-sm: 66px;
+  --ease-out: cubic-bezier(.16,1,.3,1);
+}
+
+/* ---------- Reset / base ---------- */
+*,*::before,*::after{ box-sizing:border-box; margin:0; padding:0; }
+html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+body{
+  font-family:var(--sans);
+  background:var(--bg);
+  color:var(--ink);
+  font-size:16px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:clip;
+}
+img{ display:block; max-width:100%; height:auto; }
+a{ color:inherit; }
+button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; }
+ul,ol{ list-style:none; }
+::selection{ background:var(--gold-soft); color:var(--ink); }
+:focus-visible{ outline:2px solid var(--gold); outline-offset:3px; }
+main [id]{ scroll-margin-top:calc(var(--header-h) + 6px); }
+
+/* JS-disabled safety: reveal content & preloader states only when JS is active */
+.js .reveal{ opacity:0; transform:translateY(30px); transition:opacity .95s ease var(--d,0s), transform .95s var(--ease-out) var(--d,0s); }
+.js .reveal.is-in{ opacity:1; transform:none; }
+
+.container{ width:min(100% - clamp(40px,8vw,120px), 1340px); margin-inline:auto; }
+
+.skip-link{
+  position:fixed; top:12px; left:12px; z-index:1100;
+  background:var(--ink); color:var(--paper);
+  padding:12px 20px; font-size:13px; letter-spacing:.06em; text-decoration:none;
+  transform:translateY(-200%); transition:transform .25s ease;
+}
+.skip-link:focus{ transform:none; }
+
+.section{ padding:clamp(84px,12vw,160px) 0; }
+
+/* ---------- Typography helpers ---------- */
+.eyebrow{
+  display:inline-flex; align-items:center; gap:14px;
+  font-family:var(--sans); font-size:11px; font-weight:600;
+  letter-spacing:.32em; text-transform:uppercase; color:var(--gold-deep);
+  margin-bottom:22px;
+}
+.eyebrow::before{ content:""; width:34px; height:1px; background:currentColor; opacity:.65; }
+.eyebrow--center{ display:flex; justify-content:center; }
+.eyebrow--center::before{ display:none; }
+.eyebrow--dark{ color:var(--gold-soft); }
+
+.section-title{
+  font-family:var(--serif); font-weight:500;
+  font-size:clamp(2.3rem,5.2vw,4.1rem);
+  line-height:1.04; letter-spacing:-.01em; color:var(--ink);
+}
+.section-title em{ font-style:italic; font-weight:400; color:var(--gold-deep); }
+.section-sub{ color:var(--ink-2); font-size:clamp(15.5px,1.6vw,17px); line-height:1.7; max-width:620px; margin-top:18px; }
+.lead{
+  font-family:var(--serif); font-style:italic; font-weight:400;
+  font-size:clamp(1.2rem,2vw,1.55rem); line-height:1.55; color:var(--ink-2);
+}
+.section-head{ margin-bottom:clamp(44px,7vw,84px); }
+.section-head--center{ text-align:center; }
+.section-head--center .section-sub{ margin-inline:auto; }
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:10px;
+  padding:17px 34px; font-family:var(--sans);
+  font-size:12px; font-weight:600; letter-spacing:.18em; text-transform:uppercase;
+  text-decoration:none; border:1px solid transparent; border-radius:2px;
+  transition:background-color .35s ease, color .35s ease, border-color .35s ease, transform .35s ease;
+  white-space:nowrap;
+}
+.btn--sm{ padding:13px 24px; font-size:11px; }
+.btn--block{ width:100%; }
+.btn--dark{ background:var(--ink); color:var(--paper); }
+.btn--dark:hover{ background:var(--gold-deep); border-color:var(--gold-deep); color:var(--paper); }
+.btn--light{ background:var(--paper); color:var(--ink); }
+.btn--light:hover{ background:transparent; border-color:var(--paper); color:var(--paper); }
+.btn--ghost-light{ border-color:rgba(247,244,239,.55); color:var(--paper); background:transparent; }
+.btn--ghost-light:hover{ background:var(--paper); color:var(--ink); border-color:var(--paper); }
+.btn--ghost-dark{ border-color:rgba(33,29,24,.45); color:var(--ink); background:transparent; }
+.btn--ghost-dark:hover{ background:var(--ink); color:var(--paper); border-color:var(--ink); }
+.btn--outline{ border-color:rgba(33,29,24,.5); color:var(--ink); background:transparent; }
+.btn--outline:hover{ background:var(--ink); color:var(--paper); border-color:var(--ink); }
+
+/* Underline arrow link */
+.link-arrow{
+  display:inline-flex; align-items:center; gap:12px;
+  font-family:var(--sans); font-size:12px; font-weight:600;
+  letter-spacing:.2em; text-transform:uppercase; color:var(--ink);
+  text-decoration:none; padding-bottom:7px; position:relative;
+}
+.link-arrow::after{
+  content:""; position:absolute; left:0; bottom:0; height:1px; width:100%;
+  background:currentColor; transform:scaleX(0); transform-origin:right;
+  transition:transform .5s var(--ease-out);
+}
+.link-arrow:hover::after{ transform:scaleX(1); transform-origin:left; }
+.link-arrow svg{ transition:transform .35s var(--ease-out); }
+.link-arrow:hover svg{ transform:translateX(5px); }
+.link-arrow--dark{ color:var(--paper); }
+
+/* ---------- Preloader ---------- */
+.preloader{
+  position:fixed; inset:0; z-index:1000; background:var(--bg);
+  display:grid; place-items:center;
+  opacity:1; visibility:visible;
+  transition:opacity .55s ease, visibility .55s ease;
+}
+.preloader.is-done{ opacity:0; visibility:hidden; pointer-events:none; }
+.preloader-inner{ text-align:center; }
+.preloader-brand{
+  font-family:var(--serif); font-weight:500;
+  font-size:clamp(1.9rem,5vw,2.6rem); letter-spacing:.38em; text-indent:.38em; color:var(--ink);
+}
+.preloader-sub{
+  font-family:var(--sans); font-size:10px; font-weight:600;
+  letter-spacing:.5em; text-indent:.5em; text-transform:uppercase; color:var(--taupe);
+  margin-top:10px;
+}
+.preloader-line{ display:block; width:150px; height:1px; background:var(--line); margin:26px auto 0; overflow:hidden; }
+.preloader-line span{
+  display:block; height:100%; width:100%; background:var(--gold);
+  transform:translateX(-101%); animation:preGrow .85s .15s var(--ease-out) forwards;
+}
+@keyframes preGrow{ to{ transform:translateX(0); } }
+html.is-preloading, html.is-preloading body{ overflow:hidden; }
+
+/* ---------- Header ---------- */
+.site-header{
+  position:fixed; top:0; left:0; right:0; z-index:100;
+  color:var(--paper);
+  transition:background-color .4s ease, color .4s ease, box-shadow .4s ease;
+}
+.header-inner{
+  width:min(100% - clamp(40px,6vw,100px), 1560px);
+  margin-inline:auto;
+  display:flex; align-items:center; justify-content:space-between; gap:24px;
+  min-height:var(--header-h);
+  transition:min-height .4s ease;
+}
+.site-header.is-scrolled{
+  background:rgba(246,242,235,.88);
+  -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+  color:var(--ink);
+  box-shadow:0 1px 0 var(--line);
+}
+.site-header.is-scrolled .header-inner{ min-height:var(--header-h-sm); }
+
+.brand{ display:flex; flex-direction:column; line-height:1; text-decoration:none; }
+.brand-name{ font-family:var(--serif); font-weight:600; font-size:1.55rem; letter-spacing:.3em; text-indent:.3em; }
+.brand-sub{ font-family:var(--sans); font-size:8.5px; font-weight:600; letter-spacing:.44em; text-indent:.44em; text-transform:uppercase; margin-top:5px; opacity:.75; }
+
+.site-nav{ display:flex; align-items:center; gap:clamp(18px,2.6vw,38px); }
+.site-nav a{
+  position:relative; font-size:11.5px; font-weight:600;
+  letter-spacing:.18em; text-transform:uppercase; text-decoration:none;
+  padding:8px 2px; opacity:.92;
+}
+.site-nav a::after{
+  content:""; position:absolute; left:0; bottom:2px; height:1px; width:100%;
+  background:var(--gold); transform:scaleX(0); transform-origin:right;
+  transition:transform .45s var(--ease-out);
+}
+.site-nav a:hover::after, .site-nav a.is-active::after{ transform:scaleX(1); transform-origin:left; }
+.site-nav a.is-active{ color:var(--gold-deep); }
+.site-header:not(.is-scrolled) .site-nav a.is-active{ color:var(--gold-soft); }
+
+.header-actions{ display:flex; align-items:center; gap:18px; }
+.header-actions .btn{ border-color:rgba(247,244,239,.5); color:var(--paper); }
+.site-header.is-scrolled .header-actions .btn{ border-color:rgba(33,29,24,.4); color:var(--ink); }
+.header-actions .btn:hover{ background:var(--paper); color:var(--ink); border-color:var(--paper); }
+.site-header.is-scrolled .header-actions .btn:hover{ background:var(--ink); color:var(--paper); border-color:var(--ink); }
+
+/* Hamburger */
+.nav-toggle{ display:none; flex-direction:column; gap:6px; width:46px; height:46px; align-items:center; justify-content:center; }
+.nav-toggle-bar{ display:block; width:24px; height:1.5px; background:currentColor; transition:transform .35s ease, opacity .3s ease; }
+body.menu-open .nav-toggle-bar:nth-child(1){ transform:translateY(3.75px) rotate(45deg); }
+body.menu-open .nav-toggle-bar:nth-child(2){ transform:translateY(-3.75px) rotate(-45deg); }
+
+/* ---------- Mobile menu ---------- */
+.mobile-menu{
+  position:fixed; inset:0; z-index:95; background:var(--bg);
+  display:none; flex-direction:column; justify-content:center;
+  padding:100px clamp(24px,7vw,48px) 44px;
+  overflow-y:auto;
+  opacity:0; visibility:hidden; transition:opacity .4s ease, visibility .4s ease;
+}
+body.menu-open{ overflow:hidden; }
+body.menu-open .mobile-menu{ opacity:1; visibility:visible; }
+.mobile-menu-nav a{
+  display:flex; align-items:baseline; justify-content:space-between; gap:16px;
+  font-family:var(--serif); font-size:clamp(2rem,8vw,2.7rem); font-weight:500;
+  color:var(--ink); text-decoration:none;
+  padding:15px 0; border-bottom:1px solid var(--line);
+  opacity:0; transform:translateY(20px);
+  transition:opacity .55s ease, transform .55s var(--ease-out);
+}
+.mobile-menu-nav a span{ font-family:var(--serif); font-style:italic; font-size:.55em; color:var(--gold-deep); }
+body.menu-open .mobile-menu-nav a{ opacity:1; transform:none; }
+body.menu-open .mobile-menu-nav a:nth-child(1){ transition-delay:.06s; }
+body.menu-open .mobile-menu-nav a:nth-child(2){ transition-delay:.11s; }
+body.menu-open .mobile-menu-nav a:nth-child(3){ transition-delay:.16s; }
+body.menu-open .mobile-menu-nav a:nth-child(4){ transition-delay:.21s; }
+body.menu-open .mobile-menu-nav a:nth-child(5){ transition-delay:.26s; }
+body.menu-open .mobile-menu-nav a:nth-child(6){ transition-delay:.31s; }
+.mobile-menu-foot{ margin-top:38px; display:flex; flex-direction:column; gap:14px; align-items:stretch; }
+.mobile-menu-foot .mm-link{
+  text-align:center; font-size:11.5px; font-weight:600; letter-spacing:.22em;
+  text-transform:uppercase; text-decoration:none; color:var(--ink-2); padding:6px 0;
+}
+
+/* ---------- Hero ---------- */
+.hero{ position:relative; min-height:100vh; min-height:100svh; overflow:hidden; color:var(--paper); }
+.hero-media{ position:absolute; inset:0; transform:scale(1.16); will-change:transform; }
+.hero-media img{ width:100%; height:100%; object-fit:cover; }
+.hero-overlay{
+  position:absolute; inset:0;
+  background:linear-gradient(90deg, rgba(18,15,12,.78) 0%, rgba(18,15,12,.45) 42%, rgba(18,15,12,.12) 78%, rgba(18,15,12,.05) 100%);
+}
+.hero-inner{
+  position:relative; z-index:2;
+  width:min(100% - clamp(40px,8vw,120px), 1340px); margin-inline:auto;
+  min-height:100vh; min-height:100svh;
+  display:flex; flex-direction:column; justify-content:center;
+  padding:calc(var(--header-h) + 40px) 0 110px;
+}
+.hero-eyebrow{ color:var(--gold-soft); }
+.hero-eyebrow::before{ background:var(--gold-soft); }
+.hero-title{
+  font-family:var(--serif); font-weight:500;
+  font-size:clamp(3.1rem,9.5vw,7.6rem);
+  line-height:.98; letter-spacing:-.015em;
+  animation:heroUp 1.1s .15s var(--ease-out) both;
+}
+.hero-title em{ font-style:italic; font-weight:400; color:var(--gold-soft); }
+.hero-sub{
+  margin-top:26px; font-family:var(--serif); font-style:italic; font-weight:400;
+  font-size:clamp(1.15rem,2.2vw,1.6rem); color:rgba(247,244,239,.94);
+  animation:heroUp 1.1s .3s var(--ease-out) both;
+}
+.hero-copy{
+  margin-top:14px; max-width:460px;
+  font-size:clamp(14px,1.4vw,15.5px); line-height:1.7; color:rgba(247,244,239,.72);
+  animation:heroUp 1.1s .42s var(--ease-out) both;
+}
+.hero-actions{ margin-top:40px; display:flex; gap:14px; flex-wrap:wrap; animation:heroUp 1.1s .55s var(--ease-out) both; }
+@keyframes heroUp{ from{ opacity:0; transform:translateY(28px); } to{ opacity:1; transform:none; } }
+
+.hero-scroll{
+  position:absolute; z-index:2; left:50%; bottom:30px; transform:translateX(-50%);
+  display:flex; flex-direction:column; align-items:center; gap:14px;
+  color:rgba(247,244,239,.75); font-size:9.5px; font-weight:600;
+  letter-spacing:.32em; text-transform:uppercase; text-decoration:none;
+}
+.hero-scroll-line{ position:relative; width:1px; height:54px; background:rgba(247,244,239,.35); overflow:hidden; }
+.hero-scroll-line::after{
+  content:""; position:absolute; top:-10px; left:0; width:100%; height:12px; background:var(--gold-soft);
+  animation:scrollDot 2.4s cubic-bezier(.45,0,.25,1) infinite;
+}
+@keyframes scrollDot{ 0%{ top:-12px; } 100%{ top:54px; } }
+
+/* ---------- Trust strip ---------- */
+.trust{ border-block:1px solid var(--line); background:var(--bg); }
+.trust-inner{ display:grid; grid-template-columns:repeat(4,1fr); }
+.trust-item{
+  display:flex; align-items:center; justify-content:center; gap:14px;
+  padding:30px 16px; text-align:center;
+  font-family:var(--sans); font-size:11px; font-weight:600;
+  letter-spacing:.24em; text-transform:uppercase; color:var(--ink-2);
+}
+.trust-item + .trust-item{ border-left:1px solid var(--line); }
+.trust-item::before{
+  content:""; width:6px; height:6px; flex:none;
+  background:var(--gold); transform:rotate(45deg); opacity:.85;
+}
+
+/* ---------- Story / About ---------- */
+.story-grid{ display:grid; grid-template-columns:repeat(12,1fr); gap:clamp(36px,6vw,96px); align-items:center; }
+.story-media{ grid-column:1 / 7; position:relative; aspect-ratio:4/5; background:var(--bg-soft); }
+.story-media::after{
+  content:""; position:absolute; inset:0; transform:translate(18px,18px);
+  border:1px solid rgba(168,134,79,.5); pointer-events:none;
+}
+.story-media img{ width:100%; height:100%; object-fit:cover; position:relative; }
+.story-body{ grid-column:7 / 13; }
+.story-body .section-title{ margin-bottom:26px; }
+.story-body .lead{ margin-bottom:20px; }
+.story-copy{ color:var(--ink-2); font-size:15.5px; line-height:1.75; max-width:56ch; margin-bottom:32px; }
+.story-points{ display:grid; gap:13px; margin-bottom:38px; }
+.story-points li{
+  display:flex; gap:14px; align-items:baseline;
+  font-family:var(--serif); font-size:clamp(1.05rem,1.6vw,1.25rem); font-weight:500; color:var(--ink);
+}
+.story-points li::before{
+  content:""; flex:none; width:5px; height:5px; background:var(--gold); transform:rotate(45deg);
+  align-self:center;
+}
+
+/* ---------- Services ---------- */
+.services{ background:var(--bg); }
+.services-head{ display:flex; align-items:flex-end; justify-content:space-between; gap:28px; margin-bottom:clamp(44px,7vw,80px); }
+.services-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(44px,5vw,72px) clamp(20px,2.5vw,36px); }
+.services-grid .svc:nth-child(3n+2){ margin-top:72px; }
+.svc{ display:flex; flex-direction:column; }
+.svc-media{
+  position:relative; overflow:hidden; aspect-ratio:3/4; background:var(--bg-soft); margin-bottom:20px;
+}
+.svc-media img{ width:100%; height:100%; object-fit:cover; transition:transform 1.2s var(--ease-out); }
+.svc:hover .svc-media img{ transform:scale(1.06); }
+.svc-num{
+  position:absolute; top:14px; left:16px; z-index:1;
+  font-family:var(--serif); font-style:italic; font-size:1.15rem; color:rgba(251,248,243,.95);
+  text-shadow:0 1px 12px rgba(0,0,0,.4);
+}
+.svc-name{ font-family:var(--serif); font-weight:500; font-size:clamp(1.35rem,2vw,1.7rem); line-height:1.1; margin-bottom:8px; }
+.svc-desc{ font-size:13.5px; line-height:1.65; color:var(--ink-2); max-width:34ch; margin-bottom:16px; }
+.svc .link-arrow{ font-size:11px; }
+
+/* ---------- Portfolio / Gallery ---------- */
+.work{ background:var(--paper); }
+.work-head{ display:flex; align-items:flex-end; justify-content:space-between; gap:28px; }
+.filters{
+  display:flex; flex-wrap:wrap; gap:10px 30px;
+  margin-bottom:clamp(30px,4vw,48px); padding-top:30px; border-top:1px solid var(--line);
+}
+.filter{
+  font-family:var(--sans); font-size:11.5px; font-weight:600;
+  letter-spacing:.2em; text-transform:uppercase; color:var(--taupe);
+  padding:9px 2px; position:relative;
+}
+.filter::after{
+  content:""; position:absolute; left:0; bottom:2px; height:1px; width:100%;
+  background:var(--gold-deep); transform:scaleX(0); transform-origin:left;
+  transition:transform .4s var(--ease-out);
+}
+.filter:hover::after, .filter.is-active::after{ transform:scaleX(1); }
+.filter.is-active{ color:var(--ink); }
+
+.gallery{ columns:3; column-gap:clamp(16px,2vw,26px); }
+.g-item{
+  position:relative; overflow:hidden; margin:0 0 24px; break-inside:avoid;
+  background:var(--bg-soft);
+  animation:gIn .6s var(--ease-out) both;
+}
+@keyframes gIn{ from{ opacity:0; transform:translateY(22px); } to{ opacity:1; transform:none; } }
+.g-item.is-hidden{ display:none; animation:none; }
+.g-item--wide{ aspect-ratio:4/3; }
+.g-item--tall{ aspect-ratio:3/4; }
+.g-item--sq{ aspect-ratio:1/1; }
+.g-item--portrait{ aspect-ratio:4/5; }
+.g-item img{ width:100%; height:100%; object-fit:cover; transition:transform 1.2s var(--ease-out); }
+.g-item:hover img{ transform:scale(1.07); }
+.g-tag{
+  position:absolute; top:14px; left:14px; z-index:1;
+  font-family:var(--sans); font-size:9.5px; font-weight:600; letter-spacing:.24em; text-transform:uppercase;
+  color:var(--paper); background:rgba(20,17,13,.45); padding:7px 11px;
+  -webkit-backdrop-filter:blur(4px); backdrop-filter:blur(4px);
+}
+.g-cap{
+  position:absolute; inset:auto 0 0 0; display:flex; align-items:flex-end; justify-content:space-between; gap:12px;
+  padding:70px 20px 18px;
+  background:linear-gradient(to top, rgba(20,17,13,.78), rgba(20,17,13,0));
+  color:var(--paper);
+  opacity:0; transform:translateY(10px);
+  transition:opacity .5s ease, transform .5s var(--ease-out);
+}
+.g-item:hover .g-cap{ opacity:1; transform:none; }
+.g-cap-cat{ font-family:var(--serif); font-style:italic; font-size:1.3rem; line-height:1.1; }
+.g-cap-note{ font-size:9.5px; letter-spacing:.26em; text-transform:uppercase; opacity:.85; flex:none; }
+
+/* ---------- Transformations (before/after) ---------- */
+.transform{ background:var(--bg); }
+.transform-cta{ text-align:center; margin-top:clamp(34px,5vw,52px); }
+.ba-wrap{ max-width:1180px; margin-inline:auto; }
+.ba{
+  position:relative; aspect-ratio:16/9; overflow:hidden;
+  cursor:ew-resize; touch-action:none; user-select:none; -webkit-user-select:none;
+  background:var(--bg-soft);
+}
+.ba-img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; pointer-events:none; }
+.ba-after-clip{ position:absolute; inset:0; clip-path:inset(0 0 0 var(--pos,50%)); }
+.ba-label{
+  position:absolute; top:18px; z-index:2;
+  font-family:var(--sans); font-size:10px; font-weight:600; letter-spacing:.26em; text-transform:uppercase;
+  color:var(--paper); background:rgba(20,17,13,.4); padding:8px 13px;
+  -webkit-backdrop-filter:blur(4px); backdrop-filter:blur(4px);
+}
+.ba-label--before{ left:18px; }
+.ba-label--after{ right:18px; }
+.ba-handle{
+  position:absolute; top:0; bottom:0; left:var(--pos,50%); transform:translateX(-50%);
+  width:1px; background:rgba(251,248,243,.9); z-index:3; display:flex; align-items:center; justify-content:center;
+}
+.ba-handle-grip{
+  width:48px; height:48px; border-radius:50%;
+  background:var(--paper); color:var(--ink);
+  display:flex; align-items:center; justify-content:center; gap:8px;
+  box-shadow:0 6px 24px rgba(0,0,0,.35);
+  transition:transform .3s var(--ease-out);
+}
+.ba-handle:hover .ba-handle-grip{ transform:scale(1.08); }
+.ba-note{ text-align:center; font-size:12.5px; font-style:italic; color:var(--taupe); margin-top:18px; }
+
+/* ---------- Stylists ---------- */
+.stylists{ background:var(--paper); }
+.stylists-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(28px,4vw,44px); }
+.stylist{ display:flex; flex-direction:column; }
+.stylist-media{ position:relative; overflow:hidden; aspect-ratio:3/4; background:var(--bg-soft); margin-bottom:24px; }
+.stylist-media img{ width:100%; height:100%; object-fit:cover; transition:transform 1.2s var(--ease-out); }
+.stylist:hover .stylist-media img{ transform:scale(1.05); }
+.stylist-index{
+  position:absolute; top:14px; left:16px; z-index:1;
+  font-family:var(--serif); font-style:italic; font-size:1.1rem; color:rgba(251,248,243,.95);
+  text-shadow:0 1px 12px rgba(0,0,0,.4);
+}
+.stylist-name{ font-family:var(--serif); font-weight:500; font-size:clamp(1.4rem,2vw,1.7rem); margin-bottom:6px; }
+.stylist-role{
+  font-family:var(--sans); font-size:10.5px; font-weight:600; letter-spacing:.24em;
+  text-transform:uppercase; color:var(--gold-deep); margin-bottom:14px;
+}
+.stylist-spec{ font-size:13px; font-weight:600; letter-spacing:.05em; color:var(--ink-2); margin-bottom:10px; }
+.stylist-bio{ font-size:14px; line-height:1.7; color:var(--taupe); margin-bottom:26px; }
+.stylist .btn{ margin-top:auto; }
+.stylists-note{ text-align:center; font-size:12.5px; font-style:italic; color:var(--taupe); margin-top:44px; }
+
+/* ---------- Why Moods ---------- */
+.why{ background:var(--bg); }
+.why-grid{ display:grid; grid-template-columns:1fr 1.35fr; gap:clamp(44px,7vw,110px); }
+.why-intro{ position:sticky; top:calc(var(--header-h) + 40px); align-self:start; }
+.why-intro .section-title{ margin-bottom:22px; }
+.why-list{ display:grid; }
+.why-item{ display:flex; gap:clamp(16px,2.4vw,30px); border-top:1px solid var(--line); padding:clamp(26px,3.4vw,40px) 0; }
+.why-item:last-child{ border-bottom:1px solid var(--line); }
+.why-num{
+  font-family:var(--serif); font-style:italic; font-size:1.2rem; color:var(--gold-deep);
+  padding-top:4px; min-width:44px; flex:none;
+}
+.why-mid{ flex:1; }
+.why-title{ font-family:var(--serif); font-weight:500; font-size:clamp(1.3rem,2vw,1.6rem); margin-bottom:8px; }
+.why-desc{ font-size:15px; line-height:1.65; color:var(--ink-2); max-width:48ch; }
+.why-icon{ color:var(--gold-deep); margin-top:8px; flex:none; }
+
+/* ---------- Reviews ---------- */
+.reviews{ background:var(--bg-soft); }
+.rating{ margin-top:30px; display:flex; flex-direction:column; align-items:center; gap:12px; }
+.stars{ display:flex; gap:7px; color:var(--gold-deep); }
+.rating-note{ font-size:13px; color:var(--taupe); }
+.rating-platforms{ font-size:10px; font-weight:600; letter-spacing:.3em; text-transform:uppercase; color:var(--taupe); display:flex; gap:22px; }
+.reviews-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(20px,3vw,28px); margin-top:clamp(44px,6vw,72px); }
+.review{
+  position:relative; background:var(--paper); border:1px solid var(--line);
+  padding:40px 32px 32px; display:flex; flex-direction:column;
+}
+.review:nth-child(2){ margin-top:44px; }
+.review-mark{ font-family:var(--serif); font-size:4.2rem; line-height:1; color:var(--gold-deep); opacity:.5; height:46px; }
+.review blockquote{
+  font-family:var(--serif); font-style:italic; font-weight:400;
+  font-size:1.32rem; line-height:1.5; color:var(--ink);
+  margin:14px 0 26px; flex:1;
+}
+.review figcaption{ font-size:11px; font-weight:600; letter-spacing:.24em; text-transform:uppercase; color:var(--taupe); }
+.review-tag{
+  position:absolute; top:18px; right:18px;
+  font-size:9px; font-weight:600; letter-spacing:.2em; text-transform:uppercase;
+  color:var(--gold-deep); border:1px solid currentColor; padding:4px 8px; opacity:.75;
+}
+
+/* ---------- Booking CTA ---------- */
+.cta{
+  position:relative; background:#16130E; color:var(--paper); text-align:center;
+  padding:clamp(100px,14vw,190px) 0; overflow:hidden;
+}
+.cta::before{
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:
+    radial-gradient(55% 75% at 50% 0%, rgba(168,134,79,.12), transparent 62%),
+    repeating-linear-gradient(90deg, rgba(255,255,255,.025) 0 1px, transparent 1px 130px);
+}
+.cta-inner{ position:relative; z-index:1; }
+.cta-title{
+  font-family:var(--serif); font-weight:500;
+  font-size:clamp(2.6rem,6.4vw,5.1rem); line-height:1.05; letter-spacing:-.01em;
+  color:var(--paper); margin-bottom:24px;
+}
+.cta-title em{ font-style:italic; font-weight:400; color:var(--gold-soft); }
+.cta-sub{ color:rgba(247,244,239,.72); font-size:clamp(15px,1.6vw,17px); line-height:1.7; max-width:520px; margin:0 auto 42px; }
+.cta-actions{ display:flex; gap:16px; justify-content:center; flex-wrap:wrap; }
+.cta-watermark{
+  position:absolute; right:-2%; bottom:-7%; z-index:0; pointer-events:none; user-select:none;
+  font-family:var(--serif); font-weight:500; font-size:clamp(8rem,24vw,20rem); line-height:1;
+  letter-spacing:.06em; color:rgba(255,255,255,.035); white-space:nowrap;
+}
+
+/* ---------- Contact ---------- */
+.contact{ background:var(--paper); }
+.contact-grid{ display:grid; grid-template-columns:1fr 1.1fr; gap:clamp(44px,7vw,110px); align-items:start; }
+.contact-row{ display:grid; grid-template-columns:150px 1fr; gap:18px; padding:24px 0; border-bottom:1px solid var(--line); }
+.contact-row dt{
+  font-family:var(--sans); font-size:10.5px; font-weight:600;
+  letter-spacing:.26em; text-transform:uppercase; color:var(--gold-deep); padding-top:3px;
+}
+.contact-row dd{ margin:0; font-size:16px; line-height:1.65; color:var(--ink); }
+.contact-actions{ display:flex; gap:14px; flex-wrap:wrap; margin-top:36px; }
+.contact-note{ font-size:12.5px; font-style:italic; color:var(--taupe); margin-top:28px; }
+.map{
+  position:relative; aspect-ratio:4/3; border:1px solid var(--line);
+  background:var(--bg-soft); overflow:hidden;
+}
+.map-grid{
+  position:absolute; inset:0;
+  background-image:
+    linear-gradient(rgba(33,29,24,.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(33,29,24,.055) 1px, transparent 1px);
+  background-size:44px 44px;
+}
+.map-pin{ position:absolute; top:46%; left:50%; transform:translate(-50%,-100%); color:var(--gold-deep); filter:drop-shadow(0 8px 14px rgba(0,0,0,.25)); }
+.map-note{
+  position:absolute; left:0; right:0; bottom:16px; text-align:center;
+  font-size:12px; color:var(--taupe);
+}
+
+/* ---------- Footer ---------- */
+.footer{ background:#1A1712; color:rgba(247,244,239,.8); padding:clamp(64px,8vw,110px) 0 34px; }
+.footer-grid{ display:grid; grid-template-columns:1.6fr 1fr 1.1fr 1.3fr; gap:clamp(36px,5vw,64px); }
+.footer-logo{ font-family:var(--serif); font-weight:500; font-size:2.3rem; letter-spacing:.26em; text-indent:.26em; color:var(--paper); }
+.footer-tag{ font-size:13.5px; color:rgba(247,244,239,.5); margin-top:14px; max-width:260px; line-height:1.7; }
+.footer-social{ display:flex; gap:14px; margin-top:24px; }
+.footer-social a{
+  display:inline-flex; align-items:center; justify-content:center;
+  width:42px; height:42px; border:1px solid rgba(247,244,239,.25); border-radius:50%;
+  color:var(--paper); transition:background-color .3s ease, border-color .3s ease, transform .3s ease;
+}
+.footer-social a:hover{ background:var(--gold-deep); border-color:var(--gold-deep); transform:translateY(-2px); }
+.footer-label{ font-size:10.5px; font-weight:600; letter-spacing:.28em; text-transform:uppercase; color:var(--gold-soft); margin-bottom:20px; }
+.footer-nav a{ display:block; padding:6px 0; font-size:14px; color:rgba(247,244,239,.72); text-decoration:none; transition:color .3s ease; }
+.footer-nav a:hover{ color:var(--paper); }
+.footer-contact p{ font-size:14px; line-height:1.8; color:rgba(247,244,239,.72); }
+.footer-contact a{ color:rgba(247,244,239,.72); text-decoration:none; transition:color .3s ease; }
+.footer-contact a:hover{ color:var(--paper); }
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1); margin-top:clamp(48px,6vw,72px); padding-top:26px;
+  display:flex; justify-content:space-between; align-items:center; gap:14px; flex-wrap:wrap;
+  font-size:12.5px; color:rgba(247,244,239,.45);
+}
+.footer-bottom a{ color:inherit; text-decoration:none; transition:color .3s ease; }
+.footer-bottom a:hover{ color:var(--paper); }
+.footer-legal{ display:flex; gap:26px; }
+
+/* ---------- Sticky mobile booking bar ---------- */
+.mobile-cta{
+  position:fixed; z-index:60; left:0; right:0; bottom:0;
+  background:linear-gradient(to top, rgba(22,19,14,.96), rgba(22,19,14,.78));
+  padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+  display:none; transform:translateY(110%);
+  transition:transform .5s var(--ease-out);
+}
+.mobile-cta.is-visible{ transform:none; }
+body.has-mobile-cta{ padding-bottom:84px; }
+
+/* ---------- Floating actions (back to top + chat) ---------- */
+.float{
+  position:fixed; right:clamp(16px,3vw,28px); bottom:clamp(16px,3vw,28px); z-index:80;
+  display:flex; flex-direction:column; align-items:flex-end; gap:12px;
+  transition:bottom .4s var(--ease-out);
+}
+body.has-mobile-cta .float{ bottom:calc(92px + env(safe-area-inset-bottom)); }
+.float-btn{
+  width:52px; height:52px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+  box-shadow:0 12px 32px rgba(20,17,13,.28);
+  transition:background-color .3s ease, color .3s ease, opacity .35s ease, transform .35s ease, visibility .35s ease;
+}
+.float-top{
+  background:var(--paper); color:var(--ink); border:1px solid var(--line);
+  opacity:0; visibility:hidden; transform:translateY(10px); pointer-events:none;
+}
+.float-top.is-visible{ opacity:1; visibility:visible; transform:none; pointer-events:auto; }
+.float-top:hover{ background:var(--ink); color:var(--paper); }
+.chat-toggle{ background:var(--ink); color:var(--paper); }
+.chat-toggle:hover{ background:var(--gold-deep); }
+.chat-toggle .ic-x{ display:none; }
+.chat.is-open .chat-toggle .ic-chat{ display:none; }
+.chat.is-open .chat-toggle .ic-x{ display:block; }
+.chat{ display:flex; flex-direction:column; align-items:flex-end; gap:12px; }
+.chat-options{
+  display:flex; flex-direction:column; gap:10px;
+  opacity:0; visibility:hidden; transform:translateY(8px);
+  transition:opacity .35s ease, transform .35s var(--ease-out), visibility .35s ease;
+}
+.chat.is-open .chat-options{ opacity:1; visibility:visible; transform:none; }
+.chat-option{
+  display:flex; align-items:center; gap:10px;
+  background:var(--paper); color:var(--ink); border:1px solid var(--line);
+  border-radius:999px; padding:11px 18px;
+  font-family:var(--sans); font-size:12px; font-weight:600; letter-spacing:.08em; text-transform:uppercase;
+  text-decoration:none; box-shadow:0 10px 28px rgba(20,17,13,.18);
+  transition:background-color .3s ease, color .3s ease, transform .3s ease;
+}
+.chat-option:hover{ background:var(--ink); color:var(--paper); transform:translateY(-1px); }
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .gallery{ columns:2; }
+  .why-grid{ grid-template-columns:1fr; }
+  .why-intro{ position:static; }
+  .footer-grid{ grid-template-columns:1fr 1fr; }
+}
+
+@media (max-width:860px){
+  .site-nav, .header-actions .btn{ display:none; }
+  .nav-toggle{ display:flex; }
+  .mobile-menu{ display:flex; }
+  /* Keep header readable while the (light) menu overlay is open */
+  body.menu-open .site-header{ color:var(--ink); background:transparent; box-shadow:none; }
+  body.menu-open .header-actions .btn{ border-color:rgba(33,29,24,.4); color:var(--ink); }
+  .hero-title{ font-size:clamp(3rem,13vw,5rem); }
+  .hero-inner{ justify-content:flex-end; padding-bottom:96px; }
+  .hero-actions{ flex-direction:column; align-items:stretch; }
+  .hero-actions .btn{ width:100%; }
+  .hero-scroll{ display:none; }
+  .story-grid{ grid-template-columns:1fr; }
+  .story-media{ grid-column:auto; max-width:520px; }
+  .story-body{ grid-column:auto; }
+  .services-grid{ grid-template-columns:1fr 1fr; }
+  .services-grid .svc:nth-child(3n+2){ margin-top:0; }
+  .services-grid .svc:nth-child(even){ margin-top:56px; }
+  .services-head{ flex-direction:column; align-items:flex-start; }
+  .stylists-grid{ grid-template-columns:1fr; max-width:480px; margin-inline:auto; }
+  .reviews-grid{ grid-template-columns:1fr; max-width:560px; margin-inline:auto; }
+  .review:nth-child(2){ margin-top:0; }
+  .contact-grid{ grid-template-columns:1fr; }
+  .ba{ aspect-ratio:4/3; }
+  .mobile-cta{ display:block; }
+}
+
+@media (max-width:480px){
+  .trust-inner{ grid-template-columns:1fr 1fr; }
+  .trust-item{ padding:22px 8px; font-size:10px; letter-spacing:.16em; }
+  .trust-item + .trust-item{ border-left:0; }
+  .trust-item:nth-child(even){ border-left:1px solid var(--line); }
+  .trust-item:nth-child(-n+2){ border-bottom:1px solid var(--line); }
+  .services-grid{ gap:40px 16px; }
+  .services-grid .svc:nth-child(even){ margin-top:44px; }
+  .svc-desc{ font-size:12.5px; }
+  .contact-row{ grid-template-columns:1fr; gap:6px; }
+  .footer-grid{ grid-template-columns:1fr; }
+  .cta-actions{ flex-direction:column; align-items:stretch; }
+  .cta-actions .btn{ width:100%; }
+  .hero-eyebrow{ letter-spacing:.24em; }
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce){
+  html{ scroll-behavior:auto; }
+  *, *::before, *::after{
+    animation-duration:.01ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.01ms !important;
+  }
+  .preloader{ display:none; }
+  .js .reveal{ opacity:1; transform:none; }
+  .g-item{ animation:none; }
+  .hero-title, .hero-sub, .hero-copy, .hero-actions{ animation:none; }
+}
+</style>
+
+<noscript>
+  <style>
+    .preloader{ display:none !important; }
+    .js .reveal{ opacity:1 !important; transform:none !important; }
+  </style>
+</noscript>
+</head>
+
+<body>
+<script>document.documentElement.classList.add('js');document.documentElement.classList.add('is-preloading');</script>
+
+<!-- ============================================================
+     PLACEHOLDER CONFIGURATION — replace before going live:
+     1. BOOKING URL   → every href="https://book.moodshairsalon.com"
+                        (replace with the salon's real booking link)
+     2. PHONE         → tel:+16040000000 / (604) 000-0000
+                        (also used by the floating chat "Call" button)
+     2b. WHATSAPP     → https://wa.me/16040000000 (floating chat button)
+     3. EMAIL         → hello@moodshairsalon.com (verify real address)
+     4. ADDRESS       → currently city-level placeholder (see Contact)
+     5. OPENING HOURS → placeholder hours (see Contact)
+     6. INSTAGRAM     → https://www.instagram.com/ (footer + mobile menu)
+     7. IMAGES        → demo Unsplash photography; full list in <style>
+     8. STYLISTS      → names/roles/specialties/bios/portraits (Stylists)
+     9. TESTIMONIALS  → placeholder cards (Reviews)
+    10. MAP           → .map placeholder → real Google Maps embed
+    11. PRIVACY/TERMS → footer "#" links → real policy pages
+    12. DIRECTIONS    → Google Maps search URL (Contact)
+   ============================================================ -->
+
+<!-- Preloader -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader-inner">
+    <p class="preloader-brand">MOODS</p>
+    <p class="preloader-sub">Hair Salon</p>
+    <span class="preloader-line"><span></span></span>
+  </div>
+</div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Header -->
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="Moods Hair Salon — back to top">
+      <span class="brand-name">MOODS</span>
+      <span class="brand-sub">Hair Salon</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#top">Home</a>
+      <a href="#services">Services</a>
+      <a href="#work">Our Work</a>
+      <a href="#stylists">Stylists</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+    </nav>
+
+    <div class="header-actions">
+      <!-- PLACEHOLDER BOOKING URL → replace https://book.moodshairsalon.com -->
+      <a class="btn btn--sm" href="https://book.moodshairsalon.com" target="_blank" rel="noopener">Book Appointment</a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <nav class="mobile-menu-nav" aria-label="Mobile">
+    <a href="#top"><span>01</span>Home</a>
+    <a href="#services"><span>02</span>Services</a>
+    <a href="#work"><span>03</span>Our Work</a>
+    <a href="#stylists"><span>04</span>Stylists</a>
+    <a href="#about"><span>05</span>About</a>
+    <a href="#reviews"><span>06</span>Reviews</a>
+  </nav>
+  <div class="mobile-menu-foot">
+    <!-- PLACEHOLDER BOOKING URL -->
+    <a class="btn btn--dark btn--block" href="https://book.moodshairsalon.com" target="_blank" rel="noopener">Book Appointment</a>
+    <a class="mm-link" href="tel:+16040000000">Call the salon</a>
+    <a class="mm-link" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- 3 · HERO -->
+  <section class="hero" id="top">
+    <div class="hero-media" aria-hidden="true">
+      <!-- HERO IMAGE → replace with the salon's strongest campaign shot -->
+      <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=1920&q=80"
+           srcset="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=1280&q=75 1280w,
+                   https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=1920&q=80 1920w,
+                   https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=2560&q=80 2560w"
+           sizes="100vw" fetchpriority="high" decoding="async" alt="" width="1920" height="1080">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-inner">
+      <p class="eyebrow hero-eyebrow">Moods Hair Salon — Vancouver</p>
+      <h1 class="hero-title">HAIR,<br><em>REFINED.</em></h1>
+      <p class="hero-sub">Senior stylists. Exceptional colour. Effortless confidence.</p>
+      <p class="hero-copy">An award-recognized Vancouver salon creating considered cuts, colour and transformations tailored to you.</p>
+      <div class="hero-actions">
+        <a class="btn btn--light" href="https://book.moodshairsalon.com" target="_blank" rel="noopener">Book your appointment</a>
+        <a class="btn btn--ghost-light" href="#work">Explore our work</a>
+      </div>
+    </div>
+    <a class="hero-scroll" href="#trust" aria-label="Scroll to content">
+      <span class="hero-scroll-line"></span>
+      <span>Scroll</span>
+    </a>
+  </section>
+
+  <!-- 4 · TRUST / CREDENTIAL STRIP -->
+  <section class="trust" id="trust" aria-label="Why choose Moods">
+    <div class="trust-inner container">
+      <p class="trust-item">Senior Stylists</p>
+      <p class="trust-item">Award-Recognized Team</p>
+      <p class="trust-item">Premium Hair Care</p>
+      <p class="trust-item">Vancouver</p>
+    </div>
+  </section>
+
+  <!-- 5 · INTRODUCTION / BRAND STORY -->
+  <section class="story section" id="about">
+    <div class="container story-grid">
+      <figure class="story-media reveal">
+        <!-- SALON INTERIOR IMAGE → replace with a photo of the salon -->
+        <img src="https://images.unsplash.com/photo-1523263685509-57c1d050d19b?auto=format&fit=crop&w=1000&q=75"
+             loading="lazy" decoding="async" width="1000" height="1250"
+             alt="The considered interior of Moods Hair Salon in Vancouver">
+      </figure>
+      <div class="story-body reveal" style="--d:.15s">
+        <p class="eyebrow">The Moods Experience</p>
+        <h2 class="section-title">Where expertise meets <em>individuality.</em></h2>
+        <p class="lead">Great hair is a collaboration. Every appointment begins with a conversation — then a senior stylist translates how you want to feel into a look shaped for your texture, your features and your life.</p>
+        <p class="story-copy">Moods is a premium Vancouver salon built on experience. Our team of senior stylists brings years of craft to every cut, colour and transformation — and treats every client as an individual, not an appointment.</p>
+        <ul class="story-points">
+          <li>A considered consultation before every service</li>
+          <li>Senior-level expertise at every chair</li>
+          <li>Premium products, tailored to your hair</li>
+          <li>Results designed to last beyond the chair</li>
+        </ul>
+        <a class="link-arrow" href="#stylists">Discover Moods
+          <svg width="20" height="11" viewBox="0 0 20 11" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5.5h18M13.5 1l4.5 4.5-4.5 4.5"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · SERVICES -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="services-head reveal">
+        <div>
+          <p class="eyebrow">What we do</p>
+          <h2 class="section-title">Signature Services</h2>
+        </div>
+        <!-- PLACEHOLDER BOOKING URL -->
+        <a class="link-arrow" href="https://book.moodshairsalon.com" target="_blank" rel="noopener">View all services
+          <svg width="20" height="11" viewBox="0 0 20 11" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5.5h18M13.5 1l4.5 4.5-4.5 4.5"/></svg>
+        </a>
+      </div>
+
+      <div class="services-grid">
+        <article class="svc reveal">
+          <figure class="svc-media">
+            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=700&q=75" loading="lazy" decoding="async" width="700" height="933" alt="Haircut and styling service at Moods Hair Salon">
+            <span class="svc-num">01</span>
+          </figure>
+          <div class="svc-body">
+            <h3 class="svc-name">Haircuts &amp; Styling</h3>
+            <p class="svc-desc">Precision cuts shaped to your texture — finished to move naturally with your day.</p>
+            <a class="link-arrow" href="https://book.moodshairsalon.com" target="_blank" rel="noopener">Explore service
+              <svg width="20" height="11" viewBox="0 0 20 11" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5.5h18M13.5 1l4.5 4.5-4.5 4.5"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="svc reveal" style="--d:.08s">
+          <figure class="svc-media">
+            <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=700&q=75" loading="lazy" decoding="async" width="700" height="933" alt="Colour service at Moods Hair Salon">
+            <span class="svc-num">02</span>
+          </figure>
+          <div class="svc-body">
+            <h3 class="svc-name">Colour</h3>
+            <p class="svc-desc">Considered, dimensional colour built around your complexion and your lifestyle.</p>
+            <a class="link-arrow" href="https://book.moodshairsalon.com" target="_blank" rel="noopener">Explore service
+              <svg width="20" height="11" viewBox="0 0 20 11" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5.5h18M13.5 1l4.5 4.5-4.5 4.5"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="svc reveal" style="--d:.16s">
+          <figure class="svc-media">
+            <img src="https://images.unsplash.com/photo-1618886614638-80e3c103d31a?auto=format&fit=crop&w=700&q=75" loading="lazy" decoding="async" width="700" height="933" alt="Balayage colour at Moods Hair Salon">
+            <span class="svc-num">03</span>
+          </figure>
+          <div class="svc-body">
+            <h3 class="svc-name">Balayage</h3>
+            <p class="svc-desc">Hand-painted dimension that grows out beautifully, season after season.</p>
+            <a class="link-arrow" href="https://book.moodshairsalon.com" target="_blank" rel="noopener">Explore service
+              <svg width="20" height="11" viewBox="0 0 20 11" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5.5h18M13.5 1l4.5 4.5-4.5 4.5"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="svc reveal" style="--d:.08s">
+          <figure class="svc-media">
+            <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=700&q=75" loading="lazy" decoding="async" width="700" height="933" alt="Blonde hair colour at Moods Hair Salon">
+            <span class="svc-num">04</span>
+          </figure>
+          <div class="svc-body">
+            <h3 class="svc-name">Blonde</h3>
+            <p class="svc-desc">Healthy, glossy blondes — brightness without compromise, expertly maintained.</p>
+            <a class="link-arrow" href="https://book.moodshairsalon.com" target="_blank" rel="noopener">Explore service
+              <svg width="20" height="11" viewBox="0 0 20 11" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5.5h18M13.5 1l4.5 4.5-4.5 4.5"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="svc reveal" style="--d:.16s">
+          <figure class="svc-media">
+            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=700&q=75" loading="lazy" decoding="async" width="700" height="933" alt="Men's haircut at Moods Hair Salon">
+            <span class="svc-num">05</span>
+          </figure>
+          <div class="svc-body">
+            <h3 class="svc-name">Men's Hair</h3>
+            <p class="svc-desc">Sharp, low-maintenance cuts and finishes for modern men.</p>
+            <a class="link-arrow" href="https://book.moodshairsalon.com" target="_blank" rel="noopener">Explore service
+              <svg width="20" height="11" viewBox="0 0 20 11" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5.5h18M13.5 1l4.5 4.5-4.5 4.5"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="svc reveal">
+          <figure class="svc-media">
+            <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=700&q=75" loading="lazy" decoding="async" width="700" height="933" alt="Special occasion hair styling at Moods Hair Salon">
+            <span class="svc-num">06</span>
+          </figure>
+          <div class="svc-body">
+            <h3 class="svc-name">Special Occasion</h3>
+            <p class="svc-desc">Editorial styling for weddings, events and the moments that matter.</p>
+            <a class="link-arrow" href="https://book.moodshairsalon.com" target="_blank" rel="noopener">Explore service
+              <svg width="20" height="11" viewBox="0 0 20 11" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5.5h18M13.5 1l4.5 4.5-4.5 4.5"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · OUR WORK / PORTFOLIO -->
+  <section class="work section" id="work">
+    <div class="container">
+      <div class="work-head section-head reveal">
+        <div>
+          <p class="eyebrow">Our Work</p>
+          <h2 class="section-title">Created at Moods.</h2>
+          <p class="section-sub">Explore colour, cuts, texture and transformations created by our team.</p>
+        </div>
+      </div>
+
+      <div class="filters reveal" role="group" aria-label="Filter portfolio by category">
+        <button class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="cuts" aria-pressed="false">Cuts</button>
+        <button class="filter" data-filter="colour" aria-pressed="false">Colour</button>
+        <button class="filter" data-filter="balayage" aria-pressed="false">Balayage</button>
+        <button class="filter" data-filter="blonde" aria-pressed="false">Blonde</button>
+        <button class="filter" data-filter="styling" aria-pressed="false">Styling</button>
+      </div>
+
+      <div class="gallery reveal">
+        <figure class="g-item g-item--wide" data-cat="styling">
+          <img src="https://images.unsplash.com/photo-1559599101-f09722fb4948?auto=format&fit=crop&w=800&q=72" loading="lazy" decoding="async" width="800" height="600" alt="Styled hair created at Moods Hair Salon">
+          <span class="g-tag">Styling</span>
+          <figcaption class="g-cap"><span class="g-cap-cat">Styling</span><span class="g-cap-note">01 · View</span></figcaption>
+        </figure>
+        <figure class="g-item g-item--tall" data-cat="balayage">
+          <img src="https://images.unsplash.com/photo-1521146764736-56c929d59c83?auto=format&fit=crop&w=800&q=72" loading="lazy" decoding="async" width="800" height="1067" alt="Balayage colour created at Moods Hair Salon">
+          <span class="g-tag">Balayage</span>
+          <figcaption class="g-cap"><span class="g-cap-cat">Balayage</span><span class="g-cap-note">02 · View</span></figcaption>
+        </figure>
+        <figure class="g-item g-item--tall" data-cat="blonde">
+          <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=800&q=72" loading="lazy" decoding="async" width="800" height="1067" alt="Blonde colour created at Moods Hair Salon">
+          <span class="g-tag">Blonde</span>
+          <figcaption class="g-cap"><span class="g-cap-cat">Blonde</span><span class="g-cap-note">03 · View</span></figcaption>
+        </figure>
+        <figure class="g-item g-item--sq" data-cat="colour">
+          <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=800&q=72" loading="lazy" decoding="async" width="800" height="800" alt="Colour result at Moods Hair Salon">
+          <span class="g-tag">Colour</span>
+          <figcaption class="g-cap"><span class="g-cap-cat">Colour</span><span class="g-cap-note">04 · View</span></figcaption>
+        </figure>
+        <figure class="g-item g-item--tall" data-cat="cuts">
+          <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=72" loading="lazy" decoding="async" width="800" height="1067" alt="Precision haircut styled at Moods Hair Salon">
+          <span class="g-tag">Cuts</span>
+          <figcaption class="g-cap"><span class="g-cap-cat">Cuts</span><span class="g-cap-note">05 · View</span></figcaption>
+        </figure>
+        <figure class="g-item g-item--wide" data-cat="styling">
+          <img src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&fit=crop&w=800&q=72" loading="lazy" decoding="async" width="800" height="600" alt="Editorial styling at Moods Hair Salon">
+          <span class="g-tag">Styling</span>
+          <figcaption class="g-cap"><span class="g-cap-cat">Styling</span><span class="g-cap-note">06 · View</span></figcaption>
+        </figure>
+        <figure class="g-item g-item--tall" data-cat="colour">
+          <img src="https://images.unsplash.com/photo-1620331311520-246422fd82f9?auto=format&fit=crop&w=800&q=72" loading="lazy" decoding="async" width="800" height="1067" alt="Dimensional colour at Moods Hair Salon">
+          <span class="g-tag">Colour</span>
+          <figcaption class="g-cap"><span class="g-cap-cat">Colour</span><span class="g-cap-note">07 · View</span></figcaption>
+        </figure>
+        <figure class="g-item g-item--sq" data-cat="cuts">
+          <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=800&q=72" loading="lazy" decoding="async" width="800" height="800" alt="Haircut and texture at Moods Hair Salon">
+          <span class="g-tag">Cuts</span>
+          <figcaption class="g-cap"><span class="g-cap-cat">Cuts</span><span class="g-cap-note">08 · View</span></figcaption>
+        </figure>
+        <figure class="g-item g-item--portrait" data-cat="balayage">
+          <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=800&q=72" loading="lazy" decoding="async" width="800" height="1000" alt="Balayage transformation at Moods Hair Salon">
+          <span class="g-tag">Balayage</span>
+          <figcaption class="g-cap"><span class="g-cap-cat">Balayage</span><span class="g-cap-note">09 · View</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 · FEATURED TRANSFORMATION -->
+  <section class="transform section" id="transform">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <p class="eyebrow eyebrow--center">Before &amp; After</p>
+        <h2 class="section-title">Transformations</h2>
+        <p class="section-sub">From inspiration to your signature look.</p>
+      </div>
+
+      <div class="ba-wrap reveal">
+        <div class="ba" id="ba" style="--pos:50%;">
+          <!-- SAMPLE IMAGERY → replace with a real client before/after pair -->
+          <img class="ba-img" src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=1400&q=75" loading="lazy" decoding="async" width="1400" height="787" alt="Before — sample imagery of hair before a transformation at Moods Hair Salon">
+          <div class="ba-after-clip">
+            <img class="ba-img" src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1400&q=75" loading="lazy" decoding="async" width="1400" height="787" alt="After — sample imagery of hair after a transformation at Moods Hair Salon">
+          </div>
+          <span class="ba-label ba-label--before">Before</span>
+          <span class="ba-label ba-label--after">After</span>
+          <button class="ba-handle" id="ba-handle" role="slider" aria-label="Drag to compare before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+            <span class="ba-handle-grip" aria-hidden="true">
+              <svg width="13" height="11" viewBox="0 0 13 11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 5.5h11M6 1l-4.5 4.5L6 10"/></svg>
+            </span>
+          </button>
+        </div>
+        <p class="ba-note">Sample imagery — replace with real client transformations.</p>
+      </div>
+
+      <div class="transform-cta reveal">
+        <a class="btn btn--ghost-dark" href="#work">View more work</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 · STYLISTS -->
+  <section class="stylists section" id="stylists">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">The Team</p>
+        <h2 class="section-title">Meet Your Stylist</h2>
+        <p class="section-sub">Experienced professionals who understand that great hair starts with great consultation.</p>
+      </div>
+
+      <!-- STYLIST DATA → replace placeholders with real names, roles,
+           specialties, bios and portraits. All three cards are templates. -->
+      <div class="stylists-grid">
+        <article class="stylist reveal">
+          <figure class="stylist-media">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=75" loading="lazy" decoding="async" width="700" height="933" alt="Portrait of a Moods stylist — placeholder image">
+            <span class="stylist-index">01</span>
+          </figure>
+          <div class="stylist-body">
+            <h3 class="stylist-name">Stylist Name</h3>
+            <p class="stylist-role">Senior Stylist</p>
+            <p class="stylist-spec">Colour · Balayage</p>
+            <p class="stylist-bio">Professional bio to be added — years of experience, signature techniques and client favourites.</p>
+            <a class="btn btn--dark" href="https://book.moodshairsalon.com" target="_blank" rel="noopener">Book with Stylist Name</a>
+          </div>
+        </article>
+
+        <article class="stylist reveal" style="--d:.1s">
+          <figure class="stylist-media">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=75" loading="lazy" decoding="async" width="700" height="933" alt="Portrait of a Moods stylist — placeholder image">
+            <span class="stylist-index">02</span>
+          </figure>
+          <div class="stylist-body">
+            <h3 class="stylist-name">Stylist Name</h3>
+            <p class="stylist-role">Senior Stylist</p>
+            <p class="stylist-spec">Cuts · Styling</p>
+            <p class="stylist-bio">Professional bio to be added — years of experience, signature techniques and client favourites.</p>
+            <a class="btn btn--dark" href="https://book.moodshairsalon.com" target="_blank" rel="noopener">Book with Stylist Name</a>
+          </div>
+        </article>
+
+        <article class="stylist reveal" style="--d:.2s">
+          <figure class="stylist-media">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=75" loading="lazy" decoding="async" width="700" height="933" alt="Portrait of a Moods stylist — placeholder image">
+            <span class="stylist-index">03</span>
+          </figure>
+          <div class="stylist-body">
+            <h3 class="stylist-name">Stylist Name</h3>
+            <p class="stylist-role">Senior Colourist</p>
+            <p class="stylist-spec">Blondes · Balayage</p>
+            <p class="stylist-bio">Professional bio to be added — years of experience, signature techniques and client favourites.</p>
+            <a class="btn btn--dark" href="https://book.moodshairsalon.com" target="_blank" rel="noopener">Book with Stylist Name</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="stylists-note">Placeholder profiles — replace with your team's real names, portraits and bios.</p>
+    </div>
+  </section>
+
+  <!-- 10 · WHY MOODS -->
+  <section class="why section" id="why">
+    <div class="container why-grid">
+      <div class="why-intro reveal">
+        <p class="eyebrow">Why Moods</p>
+        <h2 class="section-title">More than a <em>salon.</em></h2>
+        <p class="lead">Five reasons clients stay with us, season after season.</p>
+      </div>
+
+      <ol class="why-list">
+        <li class="why-item reveal">
+          <span class="why-num">01</span>
+          <div class="why-mid">
+            <h3 class="why-title">Senior-level expertise</h3>
+            <p class="why-desc">Every appointment is led by an experienced stylist — considered work, never rushed, never delegated.</p>
+          </div>
+          <span class="why-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.5" cy="6.5" r="3"/><circle cx="6.5" cy="19.5" r="3"/><path d="M9 8.5 22 19M9 17.5 22 7"/></svg>
+          </span>
+        </li>
+        <li class="why-item reveal">
+          <span class="why-num">02</span>
+          <div class="why-mid">
+            <h3 class="why-title">Personalized consultations</h3>
+            <p class="why-desc">We listen before we cut. Every look starts with a conversation about your hair, your habits and your goals.</p>
+          </div>
+          <span class="why-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h18v12.5H9.5L4 21.5V5.5z"/><path d="M8.5 10h9M8.5 13.5h5.5"/></svg>
+          </span>
+        </li>
+        <li class="why-item reveal">
+          <span class="why-num">03</span>
+          <div class="why-mid">
+            <h3 class="why-title">Thoughtful colour work</h3>
+            <p class="why-desc">Dimensional colour that respects your base and grows out beautifully between visits.</p>
+          </div>
+          <span class="why-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3.5s6.5 7 6.5 11.5a6.5 6.5 0 0 1-13 0C6.5 10.5 13 3.5 13 3.5z"/></svg>
+          </span>
+        </li>
+        <li class="why-item reveal">
+          <span class="why-num">04</span>
+          <div class="why-mid">
+            <h3 class="why-title">Premium products</h3>
+            <p class="why-desc">Professional-grade care that keeps your hair healthy long after you leave the chair.</p>
+          </div>
+          <span class="why-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 21C5.5 10.5 12 5.5 20.5 5.5c0 8.5-5 15-15 15z"/><path d="M5.5 21c4.5-4.5 9-8.5 13-12"/></svg>
+          </span>
+        </li>
+        <li class="why-item reveal">
+          <span class="why-num">05</span>
+          <div class="why-mid">
+            <h3 class="why-title">Long-term hair relationships</h3>
+            <p class="why-desc">The best hair is built over time. We're here for every chapter of yours.</p>
+          </div>
+          <span class="why-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M13 5.5l1.8 5.7 5.7 1.8-5.7 1.8L13 20.5l-1.8-5.7-5.7-1.8 5.7-1.8L13 5.5z"/></svg>
+          </span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 11 · SOCIAL PROOF -->
+  <section class="reviews section" id="reviews">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <p class="eyebrow eyebrow--center">Client Love</p>
+        <h2 class="section-title">What our clients say</h2>
+        <div class="rating">
+          <span class="stars" aria-label="Rated by our clients">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+          </span>
+          <p class="rating-note">Rated by our clients — connect your Google or Instagram reviews here.</p>
+          <!-- PLACEHOLDER → link each platform to the salon's real review pages -->
+          <p class="rating-platforms" aria-hidden="true"><span>Google</span><span>Instagram</span><span>Facebook</span></p>
+        </div>
+      </div>
+
+      <!-- TESTIMONIALS → replace the placeholder cards with real client reviews -->
+      <div class="reviews-grid">
+        <figure class="review reveal">
+          <span class="review-tag">Placeholder</span>
+          <span class="review-mark" aria-hidden="true">&ldquo;</span>
+          <blockquote>Client testimonial goes here.</blockquote>
+          <figcaption>— Client Name</figcaption>
+        </figure>
+        <figure class="review reveal" style="--d:.1s">
+          <span class="review-tag">Placeholder</span>
+          <span class="review-mark" aria-hidden="true">&ldquo;</span>
+          <blockquote>Client testimonial goes here.</blockquote>
+          <figcaption>— Client Name</figcaption>
+        </figure>
+        <figure class="review reveal" style="--d:.2s">
+          <span class="review-tag">Placeholder</span>
+          <span class="review-mark" aria-hidden="true">&ldquo;</span>
+          <blockquote>Client testimonial goes here.</blockquote>
+          <figcaption>— Client Name</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12 · BOOKING CTA -->
+  <section class="cta section" id="book">
+    <div class="cta-inner container">
+      <p class="eyebrow eyebrow--center eyebrow--dark">Booking</p>
+      <h2 class="cta-title">Ready for your <em>next look?</em></h2>
+      <p class="cta-sub">Book your appointment and let our team create something uniquely yours.</p>
+      <div class="cta-actions">
+        <!-- PLACEHOLDER BOOKING URL -->
+        <a class="btn btn--light" href="https://book.moodshairsalon.com" target="_blank" rel="noopener">Book an appointment</a>
+        <a class="btn btn--ghost-light" href="#contact">Contact the salon</a>
+      </div>
+    </div>
+    <span class="cta-watermark" aria-hidden="true">MOODS</span>
+  </section>
+
+  <!-- 13 · CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Visit Us</p>
+        <h2 class="section-title">Contact</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <dl>
+            <div class="contact-row">
+              <dt>Address</dt>
+              <!-- PLACEHOLDER → add the salon's full street address -->
+              <dd>Downtown Vancouver<br>British Columbia, Canada</dd>
+            </div>
+            <div class="contact-row">
+              <dt>Phone</dt>
+              <!-- PLACEHOLDER PHONE -->
+              <dd><a href="tel:+16040000000">(604) 000-0000</a></dd>
+            </div>
+            <div class="contact-row">
+              <dt>Email</dt>
+              <!-- PLACEHOLDER EMAIL → verify real address -->
+              <dd><a href="mailto:hello@moodshairsalon.com">hello@moodshairsalon.com</a></dd>
+            </div>
+            <div class="contact-row">
+              <dt>Opening Hours</dt>
+              <!-- PLACEHOLDER HOURS → confirm with the salon -->
+              <dd>Monday – Friday &middot; 9:00 AM – 6:00 PM<br>Saturday &middot; 9:00 AM – 5:00 PM<br>Sunday &middot; Closed</dd>
+            </div>
+          </dl>
+          <div class="contact-actions">
+            <a class="btn btn--dark" href="https://www.google.com/maps/search/?api=1&query=Moods+Hair+Salon+Vancouver" target="_blank" rel="noopener">Get directions</a>
+            <a class="btn btn--outline" href="tel:+16040000000">Call now</a>
+          </div>
+          <p class="contact-note">Placeholder details — update with the salon's real phone, email and address.</p>
+        </div>
+
+        <!-- MAP PLACEHOLDER → replace with a real Google Maps embed -->
+        <div class="map reveal" style="--d:.12s" role="img" aria-label="Map placeholder for Moods Hair Salon in Vancouver">
+          <div class="map-grid" aria-hidden="true"></div>
+          <span class="map-pin" aria-hidden="true">
+            <svg width="44" height="56" viewBox="0 0 24 32" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12c0 9 12 20 12 20s12-11 12-20C24 5.4 18.6 0 12 0zm0 16.5A4.5 4.5 0 1 1 12 7.5a4.5 4.5 0 0 1 0 9z"/></svg>
+          </span>
+          <p class="map-note">Map placeholder — embed your Google Maps location here.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- 14 · FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <p class="footer-logo">MOODS</p>
+        <p class="footer-tag">Premium hair salon in Vancouver. Senior stylists, exceptional colour and considered transformations.</p>
+        <div class="footer-social">
+          <!-- PLACEHOLDER INSTAGRAM → link to the salon's real profile -->
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Moods Hair Salon on Instagram">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" stroke="none"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <p class="footer-label">Explore</p>
+        <a href="#top">Home</a>
+        <a href="#services">Services</a>
+        <a href="#work">Our Work</a>
+        <a href="#stylists">Stylists</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+
+      <div class="footer-contact">
+        <p class="footer-label">Visit</p>
+        <p>Vancouver, British Columbia</p>
+        <!-- PLACEHOLDER PHONE -->
+        <p><a href="tel:+16040000000">(604) 000-0000</a></p>
+        <!-- PLACEHOLDER EMAIL -->
+        <p><a href="mailto:hello@moodshairsalon.com">hello@moodshairsalon.com</a></p>
+      </div>
+
+      <div class="footer-book">
+        <p class="footer-label">Book</p>
+        <!-- PLACEHOLDER BOOKING URL -->
+        <a class="btn btn--light" href="https://book.moodshairsalon.com" target="_blank" rel="noopener">Book appointment</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year">2026</span> Moods Hair Salon. All rights reserved.</p>
+      <div class="footer-legal">
+        <!-- PLACEHOLDER → link to real Privacy / Terms pages -->
+        <a href="#top">Privacy</a>
+        <a href="#top">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Sticky mobile booking bar -->
+<div class="mobile-cta" id="mobile-cta" aria-hidden="true">
+  <!-- PLACEHOLDER BOOKING URL -->
+  <a class="btn btn--light btn--block" href="https://book.moodshairsalon.com" target="_blank" rel="noopener">Book appointment</a>
+</div>
+
+<!-- Floating actions: back to top + chat (call / WhatsApp) -->
+<div class="float" id="float">
+  <button class="float-btn float-top" id="float-top" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <div class="chat" id="chat">
+    <div class="chat-options" id="chat-options" role="group" aria-label="Contact options">
+      <!-- PLACEHOLDER PHONE -->
+      <a class="chat-option" href="tel:+16040000000">
+        <span class="chat-option-icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </span>
+        <span class="chat-option-label">Call</span>
+      </a>
+      <!-- PLACEHOLDER WHATSAPP → wa.me/ + salon phone in international format, digits only -->
+      <a class="chat-option" href="https://wa.me/16040000000" target="_blank" rel="noopener">
+        <span class="chat-option-icon" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </span>
+        <span class="chat-option-label">WhatsApp</span>
+      </a>
+    </div>
+    <button class="float-btn chat-toggle" id="chat-toggle" aria-expanded="false" aria-controls="chat-options" aria-label="Open contact options">
+      <svg class="ic-chat" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <svg class="ic-x" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var isMobileLayout = function () { return window.matchMedia('(max-width: 860px)').matches; };
+
+  /* ---------- Preloader (fast, never stuck) ---------- */
+  var pre = document.getElementById('preloader');
+  var preHidden = false;
+  function hidePreloader() {
+    if (!pre || preHidden) return;
+    preHidden = true;
+    pre.classList.add('is-done');
+    document.documentElement.classList.remove('is-preloading');
+  }
+  if (reduceMotion) {
+    hidePreloader();
+  } else {
+    if (document.readyState === 'complete') setTimeout(hidePreloader, 450);
+    else window.addEventListener('load', function () { setTimeout(hidePreloader, 450); });
+    setTimeout(hidePreloader, 2600); // safety net — never blocks the page
+  }
+
+  /* ---------- Header state + hero parallax + mobile CTA ---------- */
+  var header = document.getElementById('site-header');
+  var heroMedia = document.querySelector('.hero-media');
+  var mcta = document.getElementById('mobile-cta');
+  var hero = document.querySelector('.hero');
+  var bookSection = document.getElementById('book');
+  var footerEl = document.querySelector('.footer');
+  var bookInView = false;
+  var footInView = false;
+  var ticking = false;
+
+  function updateMobileCta() {
+    if (!mcta) return;
+    var show = false;
+    if (isMobileLayout()) {
+      var heroH = hero ? hero.offsetHeight : 640;
+      show = window.scrollY > heroH * 0.72 && !bookInView && !footInView;
+    }
+    mcta.classList.toggle('is-visible', show);
+    mcta.setAttribute('aria-hidden', show ? 'false' : 'true');
+    document.body.classList.toggle('has-mobile-cta', show);
+  }
+
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;      requestAnimationFrame(function () {
+        header.classList.toggle('is-scrolled', window.scrollY > 24);
+        if (heroMedia && !reduceMotion && window.innerWidth > 900) {
+          heroMedia.style.transform = 'translate3d(0,' + (window.scrollY * 0.14).toFixed(1) + 'px,0) scale(1.16)';
+        }
+        if (floatTop) floatTop.classList.toggle('is-visible', window.scrollY > 700);
+        updateMobileCta();
+        ticking = false;
+      });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  if (mcta && 'IntersectionObserver' in window) {
+    var ctaWatch = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.target === bookSection) bookInView = en.isIntersecting;
+        else if (en.target === footerEl) footInView = en.isIntersecting;
+        updateMobileCta();
+      });
+    }, { rootMargin: '0px 0px -12% 0px' });
+    if (bookSection) ctaWatch.observe(bookSection);
+    if (footerEl) ctaWatch.observe(footerEl);
+  }
+
+  /* ---------- Mobile menu ---------- */
+  var toggle = document.getElementById('nav-toggle');
+  var menu = document.getElementById('mobile-menu');
+
+  function openMenu() {
+    document.body.classList.add('menu-open');
+    toggle.setAttribute('aria-expanded', 'true');
+    toggle.setAttribute('aria-label', 'Close menu');
+    menu.setAttribute('aria-hidden', 'false');
+    var first = menu.querySelector('a');
+    if (first) first.focus({ preventScroll: true });
+  }
+  function closeMenu() {
+    document.body.classList.remove('menu-open');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', 'Open menu');
+    menu.setAttribute('aria-hidden', 'true');
+    toggle.focus({ preventScroll: true });
+  }
+  toggle.addEventListener('click', function () {
+    if (document.body.classList.contains('menu-open')) closeMenu(); else openMenu();
+  });
+  menu.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () { if (!a.getAttribute('target')) closeMenu(); });
+  });
+  menu.addEventListener('click', function (e) { if (e.target === menu) closeMenu(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && document.body.classList.contains('menu-open')) closeMenu(); });
+  window.addEventListener('resize', function () { if (window.innerWidth > 860) closeMenu(); });
+
+  /* ---------- Floating back-to-top ---------- */
+  var floatTop = document.getElementById('float-top');
+  if (floatTop) {
+    floatTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+    });
+  }
+
+  /* ---------- Chat expander (call / WhatsApp) ---------- */
+  var chat = document.getElementById('chat');
+  var chatToggle = document.getElementById('chat-toggle');
+  if (chat && chatToggle) {
+    function setChat(open) {
+      chat.classList.toggle('is-open', open);
+      chatToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      chatToggle.setAttribute('aria-label', open ? 'Close contact options' : 'Open contact options');
+      var first = chat.querySelector('.chat-option');
+      if (open && first) first.focus({ preventScroll: true });
+      else if (!open) chatToggle.focus({ preventScroll: true });
+    }
+    chatToggle.addEventListener('click', function () { setChat(!chat.classList.contains('is-open')); });
+    chat.querySelectorAll('.chat-option').forEach(function (a) {
+      a.addEventListener('click', function () { setChat(false); });
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setChat(false); });
+    document.addEventListener('click', function (e) {
+      if (chat.classList.contains('is-open') && !chat.contains(e.target)) setChat(false);
+    });
+  }
+
+  /* ---------- Reveal on scroll ---------- */
+  var reveals = document.querySelectorAll('.reveal');
+  if (reduceMotion || !('IntersectionObserver' in window)) {
+    reveals.forEach(function (r) { r.classList.add('is-in'); });
+  } else {
+    var revealIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('is-in'); revealIO.unobserve(en.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    reveals.forEach(function (r) { revealIO.observe(r); });
+  }
+
+  /* ---------- Active nav link (scroll spy) ---------- */
+  var spyLinks = document.querySelectorAll('.site-nav a[href^="#"]');
+  if ('IntersectionObserver' in window && spyLinks.length) {
+    var spyIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          var id = '#' + en.target.id;
+          spyLinks.forEach(function (l) { l.classList.toggle('is-active', l.getAttribute('href') === id); });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    ['top', 'services', 'work', 'stylists', 'about', 'reviews'].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) spyIO.observe(el);
+    });
+  }
+
+  /* ---------- Portfolio filters ---------- */
+  var filters = document.querySelectorAll('.filter');
+  var gItems = document.querySelectorAll('.g-item');
+  filters.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var f = btn.getAttribute('data-filter');
+      filters.forEach(function (b) {
+        var on = b === btn;
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      gItems.forEach(function (item) {
+        var cats = (item.getAttribute('data-cat') || '').split(' ');
+        var show = f === 'all' || cats.indexOf(f) > -1;
+        item.classList.toggle('is-hidden', !show);
+      });
+    });
+  });
+
+  /* ---------- Before / After slider (pointer + keyboard) ---------- */
+  var ba = document.getElementById('ba');
+  var handle = document.getElementById('ba-handle');
+  if (ba && handle) {
+    var dragging = false;
+    function setPos(p) {
+      p = Math.min(94, Math.max(6, p));
+      ba.style.setProperty('--pos', p + '%');
+      handle.setAttribute('aria-valuenow', String(Math.round(p)));
+    }
+    function posFromEvent(ev) {
+      var clientX = ev.clientX != null ? ev.clientX : (ev.touches && ev.touches[0] ? ev.touches[0].clientX : 0);
+      var r = ba.getBoundingClientRect();
+      return ((clientX - r.left) / r.width) * 100;
+    }
+    ba.addEventListener('pointerdown', function (ev) {
+      dragging = true;
+      ba.setPointerCapture(ev.pointerId);
+      setPos(posFromEvent(ev));
+      ev.preventDefault();
+    });
+    ba.addEventListener('pointermove', function (ev) { if (dragging) setPos(posFromEvent(ev)); });
+    ['pointerup', 'pointercancel'].forEach(function (t) {
+      ba.addEventListener(t, function () { dragging = false; });
+    });
+    handle.addEventListener('keydown', function (ev) {
+      var step = ev.shiftKey ? 10 : 3;
+      var cur = parseFloat(ba.style.getPropertyValue('--pos')) || 50;
+      if (ev.key === 'ArrowLeft') setPos(cur - step);
+      else if (ev.key === 'ArrowRight') setPos(cur + step);
+      else if (ev.key === 'Home') setPos(6);
+      else if (ev.key === 'End') setPos(94);
+      else return;
+      ev.preventDefault();
+    });
+  }
+
+  /* ---------- Footer year ---------- */
+  var year = document.getElementById('year');
+  if (year) year.textContent = String(new Date().getFullYear());
+
+  /* ---------- Init ---------- */
+  updateMobileCta();
+  onScroll();
+})();
+</script>
+</body>
+</html>
